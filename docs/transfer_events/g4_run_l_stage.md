@@ -5,7 +5,7 @@
 ## 1. 推送当前实验分支（在本机执行）
 
 ```bash
-cd /path/to/local-home/orca/workspaces/pi05-scnet-reproduction/transfer-events
+cd /path/to/pi05-scnet-reproduction
 git push -u origin experiment/transfer-events
 ```
 
