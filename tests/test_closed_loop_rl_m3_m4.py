@@ -742,7 +742,7 @@ def test_round2_nn_alignment_tiebreak_filtering_and_inv_freq_ep_synthetic(tmp_pa
 def test_round2_real_rl_train_deterministic_realignment_and_weighting():
     """Offline read-only verification on local RL_TRAIN (m1_baseline_01 + m2_rollout_01_stage2a)."""
     drive_clrl = Path(
-        "/path/to/GoogleDrive/"
+        "/example/GoogleDrive/"
         "我的云端硬盘/跨本体项目优化/closed_loop_rl"
     )
     m1_root = drive_clrl / "m1_baseline_01"
