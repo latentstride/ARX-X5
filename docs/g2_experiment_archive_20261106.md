@@ -12,4 +12,4 @@
 
 归档含代码、测试、执行脚本、配置、精简 JSON 和分布图。原始 HDF5、模型权重、tokenizer 和完整轨迹另存。公开数据用 `<PROJECT_ROOT>` 等变量替换部署位置。原包哈希对应归档前文件，公开副本的历史哈希参见 [2026-11-06 发布清单](../research/g2/public-sync-20261106/manifest.json)。
 
-清单中的路径和哈希以发布时的提交为准。可在 GitHub 查看 [G2 发布提交](https://github.com/latentstride/pi05-scnet-reproduction/tree/34787e6)和 [G2-E 发布提交](https://github.com/latentstride/pi05-scnet-reproduction/tree/d64b0e4)中的原始版本。
+清单中的路径和哈希以发布时的提交为准。可在 GitHub 查看 [G2 发布提交](https://github.com/latentstride/ARX-X5/tree/387682b819a488f674c48eb67950a07d7c36cca5)和 [G2-E 发布提交](https://github.com/latentstride/ARX-X5/tree/18f173a497850de503658632a4b40844d8772f57)中的原始版本。

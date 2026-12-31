@@ -15,12 +15,12 @@
 
 ## 当前优化进度
 
-当前围绕**放置偏差与纠偏**、**右手预接近时的碰撞与对准**开展闭环后训练。实验分支已提交难例筛选、物理日志奖励、基线评测、轨迹采样、训练和配对复评脚本。训练后的成功率变化待评测确认，公开仓库暂未发布后训练前后的对照成绩。 [实验分支](https://github.com/latentstride/pi05-scnet-reproduction/tree/experiment/closed-loop-rl/experiments/closed_loop_rl) · [实验计划](https://github.com/latentstride/pi05-scnet-reproduction/blob/experiment/closed-loop-rl/docs/closed_loop_rl/plan_v2.md)
+当前围绕**放置偏差与纠偏**、**右手预接近时的碰撞与对准**开展闭环后训练。实验分支已提交难例筛选、物理日志奖励、基线评测、轨迹采样、训练和配对复评脚本。训练后的成功率变化待评测确认，公开仓库暂未发布后训练前后的对照成绩。 [实验分支](https://github.com/latentstride/ARX-X5/tree/experiment/closed-loop-rl/experiments/closed_loop_rl) · [实验计划](https://github.com/latentstride/ARX-X5/blob/experiment/closed-loop-rl/docs/closed_loop_rl/plan_v2.md)
 
 ## 个人贡献
 
-- **ARX-X5 数据与训练归档。** 整理 150 条专家示范的采集清单、数据划分和训练集归一化统计，归档数据读取和 EMA 微调脚本。 [采集清单](research/final_20261126/collection-manifest.json) · [归档提交](https://github.com/latentstride/pi05-scnet-reproduction/commit/a1901e2)
-- **EMA 推理接入。** 在已有的 Orbax 推理入口上接入 safetensors EMA 分片，校验参数键、形状和类型，再将训练分区加载到 PACE 基座。 [实现提交](https://github.com/latentstride/pi05-scnet-reproduction/commit/a2ee356)
+- **ARX-X5 数据与训练归档。** 整理 150 条专家示范的采集清单、数据划分和训练集归一化统计，归档数据读取和 EMA 微调脚本。 [采集清单](research/final_20261126/collection-manifest.json) · [归档提交](https://github.com/latentstride/ARX-X5/commit/9db4278b12c4d6f2fee183f36f220d66ac1cb7ea)
+- **EMA 推理接入。** 在已有的 Orbax 推理入口上接入 safetensors EMA 分片，校验参数键、形状和类型，再将训练分区加载到 PACE 基座。 [实现提交](https://github.com/latentstride/ARX-X5/commit/a9d338f5dab6d23189e06903152e62ecc986e096)
 - **仿真评测与失败诊断。** 补充固定 K15 复跑的 Colab 入口和预测诊断脚本，对照保存的预测与物理轨迹，记录 seed 3 的放置偏差与 seed 4 的预接近碰撞。 [诊断脚本](scripts/audit_l_stage_predictions.py) · [失败分析](docs/transfer_events/f15_failure_analysis.md#5-放置偏差预接近碰撞与交接高度)
 
 ## 仿真录像
